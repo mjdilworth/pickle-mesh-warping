@@ -1,0 +1,179 @@
+[DEBUG] SDL initialized with videodriver: KMSDRM
+[DEBUG] Window created
+[DEBUG] GL context created
+[DEBUG] Opening video file: vid.mp4
+[DEBUG] FFmpeg interrupt check 1 (stop=0)
+[DEBUG] Found video stream: index=0, codec=27, resolution=1920x1080
+[DEBUG] Using decoder: h264
+[DEBUG] Found h264_v4l2m2m hardware decoder, using it
+[h264_v4l2m2m @ 0x559e493740] Using device /dev/video10
+[h264_v4l2m2m @ 0x559e493740] driver 'bcm2835-codec' on card 'bcm2835-codec-decode' in mplane mode
+[h264_v4l2m2m @ 0x559e493740] requesting formats: output=H264/none capture=YU12/yuv420p
+[DEBUG] Decoder opened successfully: h264_v4l2m2m, pix_fmt=0
+[DEBUG] Video file opened: 1920x1080
+[DEBUG] Priming decoder with initial packets
+[DEBUG] Prime packet 0, send result: 0
+[DEBUG] Prime packet 1, send result: 0
+[DEBUG] Prime packet 2, send result: 0
+[DEBUG] Prime packet 3, send result: 0
+[DEBUG] Prime packet 4, send result: 0
+[DEBUG] Prime packet 5, send result: 0
+[DEBUG] Prime packet 6, send result: 0
+[DEBUG] Prime packet 7, send result: 0
+[DEBUG] Prime packet 8, send result: 0
+[DEBUG] Prime packet 9, send result: 0
+[DEBUG] Seeking back to start after priming
+[DEBUG] Video opened successfully: 1920x1080
+[DEBUG] Renderer initialized
+Controls: 1-4 select corner, arrows to move, Esc/Q to quit.
+[DEBUG] Trying to read frame #1 (NV12)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
+[DEBUG] avcodec_send_packet result: 0
+[DEBUG] avcodec_receive_frame result: -11, format: -1 (NV12=23)
